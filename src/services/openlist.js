@@ -1,5 +1,5 @@
 const OPENLIST = 'https://public.moonedge.cn'
-export const ALBUM_PATH = '/胡桃生日会图集/2026年线下应援'
+export const ALBUM_PATH = '/胡桃生日会图集'
 const IMG_EXT = /\.(jpe?g|png|gif|webp|avif)$/i
 
 /**
