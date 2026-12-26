@@ -97,8 +97,8 @@ src/
 
 相册页通过 OpenList 动态枚举目录，无需手动维护图片列表：
 
-- 服务地址：`https://public.moonedge.cn`
-- 根目录：`/胡桃生日会图集/2026年线下应援`
+- 服务地址：`https://list.moonedge.cn`
+- 根目录：`/胡桃生日会图集`
 
 展示规则：
 
